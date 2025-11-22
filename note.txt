@@ -1,0 +1,7 @@
+cd ~/rag-chatbot
+docker build -t rag-chatbot:latest .
+docker run -d \
+  --name rag-chatbot \
+  --restart=always \
+  -p 7860:7860 \
+  rag-chatbot:latest

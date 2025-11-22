@@ -1,0 +1,30 @@
+{"input": "question: What is C++?", "output": "C++ is a mid-level, object-oriented programming (OOP) language developed by Bjarne Stroustrup as an extension of the C language."}
+{"input": "question: Why is C++ called a 'mid-level language'?", "output": "C++ is considered mid-level because it combines high-level features like OOP with the ability to perform low-level memory manipulation using pointers."}
+{"input": "question: What are the core OOP principles in C++?", "output": "The core OOP principles are Encapsulation, Inheritance, Polymorphism, and Abstraction."}
+{"input": "question: What is the main difference between C and C++?", "output": "C++ is object-oriented, supporting Classes and Objects; C is primarily a procedural language and lacks core OOP features."}
+{"input": "question: Define a 'Class' in C++.", "output": "A Class is a blueprint for creating objects, encapsulating data (attributes) and methods that operate on that data."}
+{"input": "question: What does Polymorphism mean in C++?", "output": "Polymorphism allows a single interface (like a function name) to handle different data types or classes, often achieved via function overloading or overriding."}
+{"input": "question: Where is C++ most commonly used?", "output": "C++ is widely used in Game Development (Game Engines), Operating Systems, Embedded Systems, and high-performance financial software."}
+{"input": "question: What is the STL in C++?", "output": "STL (Standard Template Library) is a powerful set of libraries providing generic algorithms, containers (like vector, map), and iterators."}
+{"input": "question: What are Pointers used for in C++?", "output": "Pointers store memory addresses, enabling direct memory management and high-speed data access."}
+{"input": "question: Explain 'pass by value' vs 'pass by reference'.", "output": "Pass by value sends a data copy to a function; pass by reference sends the memory address, allowing the function to modify the original data."}
+{"input": "question: What are the Stack and Heap memory areas?", "output": "Stack memory is for local variables and is managed automatically (fast). Heap memory is for dynamic allocation and requires manual management using 'new' and 'delete' (slower)."}
+{"input": "question: What major feature did C++11 introduce?", "output": "C++11 introduced Lambda expressions, the 'auto' keyword for type inference, and official multi-threading support."}
+{"input": "question: How is memory allocated dynamically in C++?", "output": "Memory is allocated using the 'new' operator and must be freed using the 'delete' operator."}
+{"input": "question: How is Encapsulation achieved in C++?", "output": "Encapsulation is achieved by using access specifiers ('public', 'private', 'protected') to control visibility and modification of class members."}
+{"input": "question: What is the purpose of the 'virtual' keyword?", "output": "The 'virtual' keyword enables runtime polymorphism and allows derived class functions to be called through a base class pointer."}
+{"input": "question: Explain the 'const' keyword in C++.", "output": "The 'const' keyword specifies that a variable, pointer, or function cannot be modified."}
+{"input": "question: What is an 'Iterator' in STL?", "output": "An iterator is an object that acts like a pointer to an element within a container, allowing traversal and manipulation of elements."}
+{"input": "question: What is a 'Vector' in C++ STL?", "output": "A vector is a dynamic array (resizable array) that stores elements in contiguous memory locations."}
+{"input": "question: What does the term 'operator overloading' mean?", "output": "Operator overloading allows operators like + or - to be redefined to work with user-defined types (classes and objects)."}
+{"input": "question: What is a Destructor?", "output": "A Destructor is a special class member function that is automatically called when an object is destroyed, typically used to free up resources or memory."}
+{"input": "question: Name an alternative to C++ for game development.", "output": "A common alternative is C#, often used with the Unity game engine."}
+{"input": "question: What are the benefits of using header files?", "output": "Header files (.h or .hpp) are used to declare functions and classes, allowing separate compilation and code organization."}
+{"input": "question: What is the purpose of the 'namespace' keyword?", "output": "Namespaces are used to organize code into logical groups and prevent naming conflicts between different libraries."}
+{"input": "question: What is the 'main' function?", "output": "The 'main' function is the entry point of every C++ program, where execution begins."}
+{"input": "question: What is a 'reference' in C++?", "output": "A reference is an alias or alternative name for an existing variable, often used as a safer alternative to pointers."}
+{"input": "question: What is RAII in C++?", "output": "RAII (Resource Acquisition Is Initialization) is a programming technique where resource management (like memory or file handles) is tied to the object's lifetime."}
+{"input": "question: How do you declare an array in C++?", "output": "Arrays are declared with the data type followed by the array name and the size in square brackets, such as 'int myArray[10];'."}
+{"input": "question: What does the 'inline' keyword suggest?", "output": "The 'inline' keyword is a suggestion to the compiler to replace the function call with the function's body at compile time to reduce overhead."}
+{"input": "question: What is an 'abstract class'?", "output": "An abstract class is a class that cannot be instantiated (cannot create objects directly) and is designed only to be inherited by other classes."}
+{"input": "question: What are 'templates' in C++?", "output": "Templates allow the creation of functions and classes that can work with any data type, providing generic programming capabilities."}
